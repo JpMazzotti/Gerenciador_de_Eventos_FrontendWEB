@@ -1,0 +1,96 @@
+.pagina {
+  min-height: 100vh;
+  background: #f1f5f9;
+}
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.titulo {
+  margin: 0;
+  font-size: 22px;
+  color: #1e293b;
+}
+
+.usuario {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nome {
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.botaoSair {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #e2e8f0;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.botaoSair:hover {
+  background: #cbd5e1;
+}
+
+.conteudo {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.barraAcoes {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.botaoAdicionar {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.botaoAdicionar:hover {
+  filter: brightness(0.92);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.estado {
+  margin: 40px 0;
+  text-align: center;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.erro {
+  margin: 0 0 16px;
+  padding: 12px 16px;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 8px;
+  font-size: 14px;
+}
