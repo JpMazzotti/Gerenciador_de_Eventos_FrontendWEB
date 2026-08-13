@@ -1,0 +1,88 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+}
+
+.imagem {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.semImagem {
+  width: 100%;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eceff1;
+  color: #90a4ae;
+  font-size: 14px;
+}
+
+.corpo {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.titulo {
+  margin: 0;
+  font-size: 18px;
+  color: #1e293b;
+}
+
+.info {
+  margin: 0;
+  font-size: 14px;
+  color: #475569;
+}
+
+.rotulo {
+  font-weight: 600;
+  color: #334155;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.botaoEditar,
+.botaoExcluir {
+  flex: 1;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.botaoEditar {
+  background: #4f46e5;
+  color: #ffffff;
+}
+
+.botaoExcluir {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.botaoEditar:hover,
+.botaoExcluir:hover {
+  filter: brightness(0.92);
+}
